@@ -1,12 +1,12 @@
 {
-  "versionCode": 17,
-  "versionName": "1.9",
-  "apk": "https://github.com/reldnix1993/deltalog/releases/download/v1.9/DeltaLog-1.9.apk",
+  "versionCode": 19,
+  "versionName": "2.0",
+  "apk": "https://github.com/reldnix1993/deltalog/releases/download/v2.0/DeltaLog-2.0.apk",
   "notes": [
-    "운동 검색이 똑똑해졌어요: 영문명·줄임말·별명으로도 찾아져요 (예: AB 슬라이드, 사레레, OHP)",
-    "새 운동: 리스트 롤러 (추감기)",
-    "횟수만 기록하는 운동도 아래에 완료 횟수 합계가 나와요",
-    "숫자 입력창 바깥을 눌러도 입력한 값이 저장돼요",
+    "운동 순서를 꾹 눌러 옮기면 다른 운동들이 부드럽게 비켜나요",
+    "끌던 운동을 목록 맨 위·아래로 가져가면 목록이 자동으로 스크롤돼요",
+    "무게 +/− 단위가 기구에 맞게 바뀌어요 (덤벨 1kg, 바벨 1.25·2.5·5kg, 머신 2.5·5kg)",
+    "운동 목록에서 운동을 지울 때 한 번 더 확인해요",
     "덮어 설치하면 기록이 그대로 유지돼요"
   ]
 }
